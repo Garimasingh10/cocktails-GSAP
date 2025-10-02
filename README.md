@@ -74,13 +74,11 @@ npm run dev
 
 Open [http://localhost:5173](http://localhost:5173) in your browser to view the project.
 
-## 📸 Demo
 
-[Live Demo](https://cocktails-gsap-cqyu.vercel.app/)
 
 ## 🙋‍♂️ Author
 
-Your Name – @vanshsuri07
+Your Name – @Garimasingh10
 
 Feel free to reach out or contribute!
 
